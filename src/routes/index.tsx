@@ -1,23 +1,36 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+import ImportedPortfolio from "@/components/ImportedPortfolio";
+
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      {
+        title:
+          "Dr. S. P. Suriyaraj | Startup Mentor, Scientific Strategist & Strategic Investor",
+      },
+      {
+        name: "description",
+        content:
+          "Dr. S. P. Suriyaraj — startup mentor, scientific strategist and startup investor supporting research-led innovation and technology development.",
+      },
+      {
+        property: "og:title",
+        content:
+          "Dr. S. P. Suriyaraj | Startup Mentor, Scientific Strategist & Strategic Investor",
+      },
+      {
+        property: "og:description",
+        content:
+          "Dr. S. P. Suriyaraj — startup mentor, scientific strategist and startup investor supporting research-led innovation and technology development.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
+  return <ImportedPortfolio />;
 }

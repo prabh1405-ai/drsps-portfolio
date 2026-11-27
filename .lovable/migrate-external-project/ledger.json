@@ -1,0 +1,104 @@
+{
+  "source": "github",
+  "source_url": "https://github.com/akroughmail-akak/Suriya_raj.git",
+  "capabilities": [
+    {
+      "capability": "code",
+      "source": "Static React/Vite portfolio with six HTML pages, scripts, styles, and local media",
+      "outcome": "Recreate the complete site in the TanStack Start app while preserving its paths, content, interactions, styling, and media",
+      "status": "migrate",
+      "next_action": "Implement and verify all six pages and the appointment flow"
+    },
+    {
+      "capability": "schema",
+      "source": "No database, schema, or data provider detected",
+      "outcome": "No application schema to migrate",
+      "status": "not_applicable",
+      "next_action": "None"
+    },
+    {
+      "capability": "records",
+      "source": "No record store or export detected",
+      "outcome": "No existing records to import",
+      "status": "not_applicable",
+      "next_action": "None"
+    },
+    {
+      "capability": "auth_identities",
+      "source": "No authentication or user identities detected",
+      "outcome": "No accounts to migrate",
+      "status": "not_applicable",
+      "next_action": "None"
+    },
+    {
+      "capability": "authorization",
+      "source": "No roles, permissions, or protected resources detected",
+      "outcome": "No access rules to migrate",
+      "status": "not_applicable",
+      "next_action": "None"
+    },
+    {
+      "capability": "uploaded_file_bytes",
+      "source": "Bundled portfolio photos, team photos, sector imagery, and press thumbnails",
+      "outcome": "Copy original asset files into the app's public media paths",
+      "status": "migrate",
+      "next_action": "Verify every referenced local image loads"
+    },
+    {
+      "capability": "external_providers",
+      "source": "WhatsApp appointment handoff and contact links; LinkedIn, Instagram, and YouTube links",
+      "outcome": "Preserve original destinations and WhatsApp message generation",
+      "status": "migrate",
+      "next_action": "Verify appointment validation and generated WhatsApp destination"
+    },
+    {
+      "capability": "public_endpoints",
+      "source": "None detected",
+      "outcome": "No endpoints to migrate",
+      "status": "not_applicable",
+      "next_action": "None"
+    },
+    {
+      "capability": "callbacks",
+      "source": "None detected",
+      "outcome": "No callbacks to migrate",
+      "status": "not_applicable",
+      "next_action": "None"
+    },
+    {
+      "capability": "webhooks",
+      "source": "None detected",
+      "outcome": "No webhooks to migrate",
+      "status": "not_applicable",
+      "next_action": "None"
+    },
+    {
+      "capability": "schedules",
+      "source": "None detected",
+      "outcome": "No scheduled jobs to migrate",
+      "status": "not_applicable",
+      "next_action": "None"
+    },
+    {
+      "capability": "secrets",
+      "source": "No environment variables or secrets detected",
+      "outcome": "No secret values required",
+      "status": "not_applicable",
+      "next_action": "None"
+    },
+    {
+      "capability": "cutover",
+      "source": "Original GitHub repository and third-party destinations",
+      "outcome": "Preview the recreated site here; do not alter the source repository or external destinations",
+      "status": "not_applicable",
+      "next_action": "Publishing or domain cutover was not requested"
+    },
+    {
+      "capability": "verification",
+      "source": "Six pages, local media, animated sections, and appointment form",
+      "outcome": "Pending live-preview checks",
+      "status": "pending",
+      "next_action": "Check all routes, media, mobile layout, and appointment handoff"
+    }
+  ]
+}
